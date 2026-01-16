@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="landing">
+    <img class="bg-img" src="{{ url_for('static', filename='bg.jpg') }}">
+    <div class="overlay">
+        <h1 style="color: #147b7d;">Welcome to the Mental Health Check-In</h1>
+<p style="color: #d5f1f1;">This is not a diagnostic tool but helps you reflect on your well-being.</p>
+<div class="button-group" style="margin-top: 40px; display: flex; gap: 15px; justify-content: center;">
+     <a class="btn primary" href="/questionnaire">Take Assessment</a>
+        <a class="btn primary" href="/wellbeing">Well-Being Tips</a>
+     </div>
+    </div>
+</div>
+</body>
+</html>
+

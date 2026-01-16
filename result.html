@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assessment Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="result-container">
+    <h2 class="result-title">Your Mental Health Assessment</h2>
+
+    <div class="score-display">
+        <p class="score-label">Your Score:</p>
+        <p class="score-value">{{ score }}</p>
+    </div>
+
+    <p class="result-feedback">{{ result_text }}</p>
+
+    <div class="recommendation">
+        <strong>Recommendation:</strong><br>
+        {{ recommendation }}
+    </div>
+
+    <div class="result-actions">
+        <a href="/questionnaire" class="btn primary">Retake Assessment</a>
+        <a href="/wellbeing" class="btn secondary">Well-Being Tips</a>
+    </div>
+</div>
+
+</body>
+</html>

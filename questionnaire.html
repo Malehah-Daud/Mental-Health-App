@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Questionnaire</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Mental Health Questionnaire</h2>
+<p class="subtitle">Answer honestly to reflect on your emotional wellbeing.</p>
+<body style="background-color: #ebf4f3;">
+
+<form action="/result" method="POST">
+    {% for q in questions %}
+    <div class="question-block">
+        <p>{{ q }}</p>
+        <div class="options">
+            <label><input type="radio" name="answer{{ loop.index }}" value="Never" required> Never</label>
+            <label><input type="radio" name="answer{{ loop.index }}" value="Sometimes"> Sometimes</label>
+            <label><input type="radio" name="answer{{ loop.index }}" value="Often"> Often</label>
+        </div>
+    </div>
+    {% endfor %}
+
+    <button type="submit" class="btn">Submit</button>
+</form>
+
+</body>
+</html>
+
